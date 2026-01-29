@@ -1,75 +1,75 @@
 //Diseño de la card base
 .cardDesign {
-	width: 100%;
-	height: auto;
-	padding: 20px 30px;
+    width: 100%;
+    height: auto;
+    padding: 20px 30px;
 }
 
 
 @media (min-width: 768px) {
-	.cardDesign{
+    .cardDesign {
         padding: 20px !important;
     }
 }
 
 @media (max-width: 600px) {
-    .cardDesign{
+    .cardDesign {
         padding: 15px !important;
     }
 }
 
 //Diseño de la card para cuando tenemos exceso de texto
 .cardDesignFullText {
-	width: 100%;
-	height: auto;
-	padding: 20px 30px;
+    width: 100%;
+    height: auto;
+    padding: 20px 30px;
 }
 
 @media (min-width: 768px) {
-	.cardDesignFullText{
+    .cardDesignFullText {
         padding: 20px !important;
     }
 }
 
 @media (max-width: 600px) {
-    .cardDesignFullText{
+    .cardDesignFullText {
         padding: 10px !important;
     }
 }
 
 @media (max-width: 500px) {
-    .cardDesignFullText{
+    .cardDesignFullText {
         padding: 10px 6px !important;
     }
 }
 
 //Contenedor de las cards
 .cardDesignFather {
-	width: 100%;
-	height: auto;
-	display: grid;
-	grid-template-columns: 1fr;
-	grid-template-rows: auto;
-	padding: 20px 30px;
-	gap: 20px;
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    padding: 20px 30px;
+    gap: 20px;
 }
 
 @media (max-width: 800px) {
-    .cardDesignFather{
+    .cardDesignFather {
         padding: 20px;
         gap: 20px;
     }
 }
 
 @media (max-width: 600px) {
-    .cardDesignFather{
+    .cardDesignFather {
         padding: 10px;
         gap: 10px;
     }
 }
 
 @media (max-width: 500px) {
-    .cardDesignFather{
+    .cardDesignFather {
         padding: 5px;
         gap: 10px;
     }
@@ -77,29 +77,32 @@
 
 //Cards de las unidades (Seccion del polilibro)
 .unitCardsContainerFather {
-	height: auto;
-	width: 100%;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	flex-direction: column;
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
 .unitCardsContainer {
-	display: grid;
-	grid-template-columns: 1fr .2fr 1fr; /* 3 columnas para incluir conectores */
-	grid-template-rows: auto;
-	padding: 30px 100px;
-	width: 100%;
-	height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+    padding: 30px 100px;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+    // gap: 20px; // Optional: add gap if needed, though padding in cards might handle it
 }
 
 /* Estilos para los conectores con gradientes sutiles */
 .connector-container {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	height: auto; // Reducido de 160px a 60px para un espaciado más compacto
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto; // Reducido de 160px a 60px para un espaciado más compacto
 }
 
 /* Estilos base para conectores */
@@ -173,118 +176,116 @@
 }
 
 /* Asignar las clases correctas a los conectores según el flujo */
-#connector-1-2 { 
+#connector-1-2 {
     @extend .connector-horizontal-right;
 }
-#connector-3-4 { 
+
+#connector-3-4 {
     @extend .connector-horizontal-left;
 }
-#connector-5-6 { 
+
+#connector-5-6 {
     @extend .connector-horizontal-right;
 }
 
 /* Estilos para las celdas vacías */
 .empty-cell {
-	grid-column: span 1;
+    grid-column: span 1;
 }
 
 /* Ajustes para las cards */
 .cardUnit {
-	height: 160px;
-	padding: 25px 20px 20px 20px;
-	display: flex;
-	justify-content: flex-start;
-	align-items: flex-start;
-	flex-direction: column;
-	transition: all .2s ease;
-	cursor: pointer;
+    height: 160px;
+    padding: 25px 20px 20px 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    transition: all .2s ease;
+    cursor: pointer;
 }
 
 .linkContainer {
-	width: 100%;
-	height: auto;
+    width: 100%;
+    height: auto;
 }
 
-/* Posicionamiento específico de las cards */
-#a1Link { grid-column: 1; grid-row: 1; }
-#a2Link { grid-column: 3; grid-row: 1; }
-#a3Link { grid-column: 3; grid-row: 3; }
-#a4Link { grid-column: 1; grid-row: 3; }
-#a5Link { grid-column: 1; grid-row: 5; }
-#a6Link { grid-column: 3; grid-row: 5; }
+/* Posicionamiento específico de las cards ya no es necesario con el nuevo layout auto-flow */
+
 
 /* Colores de las cards */
 #a1 {
-	border-bottom: 20px #9CD1B8 solid;
-	&:hover {
-		padding: 10px 20px 20px 20px;
-		border-bottom: 40px #6BA08D solid;
-	}
+    border-bottom: 20px #9CD1B8 solid;
+
+    &:hover {
+        padding: 10px 20px 20px 20px;
+        border-bottom: 40px #6BA08D solid;
+    }
 }
+
 #a2 {
-	border-bottom: 20px #E99DA5 solid;
-	&:hover {
-		padding: 10px 20px 20px 20px;
-		border-bottom: 40px #D77A86 solid;
-	}
+    border-bottom: 20px #E99DA5 solid;
+
+    &:hover {
+        padding: 10px 20px 20px 20px;
+        border-bottom: 40px #D77A86 solid;
+    }
 }
+
 #a3 {
-	border-bottom: 20px #B19CD9 solid;
-	&:hover {
-		padding: 10px 20px 20px 20px;
-		border-bottom: 40px #9A83C9 solid;
-	}
+    border-bottom: 20px #B19CD9 solid;
+
+    &:hover {
+        padding: 10px 20px 20px 20px;
+        border-bottom: 40px #9A83C9 solid;
+    }
 }
+
 #a4 {
-	border-bottom: 20px #F0A399 solid;
-	&:hover {
-		padding: 10px 20px 20px 20px;
-		border-bottom: 40px #D77A70 solid;
-	}
+    border-bottom: 20px #F0A399 solid;
+
+    &:hover {
+        padding: 10px 20px 20px 20px;
+        border-bottom: 40px #D77A70 solid;
+    }
 }
+
 #a5 {
-	border-bottom: 20px #A7B4DB solid;
-	&:hover {
-		padding: 10px 20px 20px 20px;
-		border-bottom: 40px #8896C7 solid;
-	}
+    border-bottom: 20px #A7B4DB solid;
+
+    &:hover {
+        padding: 10px 20px 20px 20px;
+        border-bottom: 40px #8896C7 solid;
+    }
 }
 
 /* Nueva card para Proyecto Final */
 #a6 {
-	border-bottom: 20px #7BA7CC solid;
-	&:hover {
-		padding: 10px 20px 20px 20px;
-		border-bottom: 40px #61829d solid;
-	}
+    border-bottom: 20px #7BA7CC solid;
+
+    &:hover {
+        padding: 10px 20px 20px 20px;
+        border-bottom: 40px #61829d solid;
+    }
 }
 
 @media (max-width: 1200px) {
-	.unitCardsContainer {
-		padding: 20px 50px;
-	}
+    .unitCardsContainer {
+        padding: 20px 50px;
+    }
 }
 
 @media (max-width: 900px) {
     .unitCardsContainer {
         display: grid;
         grid-template-columns: 1fr;
+        grid-auto-flow: row;
+        /* Reset to row flow for mobile */
         padding: 20px;
         gap: 10px;
     }
-    
-    /* Reposicionar todos los elementos en una sola columna */
-    #a1Link { grid-column: 1; grid-row: 1; }
-    #connector-1-2 { grid-column: 1; grid-row: 2; }
-    #a2Link { grid-column: 1; grid-row: 3; }
-    #connector-2-3 { grid-column: 1; grid-row: 4; }
-    #a3Link { grid-column: 1; grid-row: 5; }
-    #connector-3-4 { grid-column: 1; grid-row: 6; }
-    #a4Link { grid-column: 1; grid-row: 7; }
-    #connector-4-5 { grid-column: 1; grid-row: 8; }
-    #a5Link { grid-column: 1; grid-row: 9; }
-    #connector-5-6 { grid-column: 1; grid-row: 10; }
-    #a6Link { grid-column: 1; grid-row: 11; }
+
+    /* Reposicionar todos los elementos en una sola columna - No longer needed as HTML is sequential */
 
     /* Ajustar todos los conectores para que sean verticales */
     .connector-horizontal-right,
@@ -327,64 +328,65 @@
 }
 
 @media (min-width: 901px) {
+
     .connector-horizontal-right,
     .connector-horizontal-left {
         bottom: -60px;
     }
-    
+
     .connector-vertical {
         bottom: auto;
     }
 }
 
 /*container de cards*/
-.cardDesign_container{
-	display: grid;
-	grid-template-columns: repeat(2, 1fr);
-	grid-template-rows: auto;
-	height: auto;
+.cardDesign_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    height: auto;
 
-	@media (max-width: 1200px) {
-		&{
-			display: grid;
-			grid-template-columns: 1fr;
-			grid-template-rows: auto;
-			gap: 10px;
-		}
-	}
+    @media (max-width: 1200px) {
+        & {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: auto;
+            gap: 10px;
+        }
+    }
 }
 
 //card desgin para cuando es una card principal
 
-.titleContainer{
-	padding: 10px 15px;
-	margin: 0;
+.titleContainer {
+    padding: 10px 15px;
+    margin: 0;
 }
 
-.cardMainContainerTitle{
-	display: grid;
-	grid-template-columns: 1fr;
-	grid-template-rows: auto;
+.cardMainContainerTitle {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
 }
 
 
 //Card simple para texto plano
-.simpleCardText{
-	display: flex;
-	justify-content: flex-start;
-	align-items: center;
-	padding: 20px;
+.simpleCardText {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
 
-	ol{
-		margin: 0 !important;
-	}
+    ol {
+        margin: 0 !important;
+    }
 }
 
 //Cards para el lista de elementos U5
 .step-list {
     padding-left: 0;
     list-style-type: none;
-	padding: 5px 20px;
+    padding: 5px 20px;
 }
 
 .step-card {
@@ -409,7 +411,7 @@
     border-radius: 50%;
     display: inline-flex;
     justify-content: center;
-    align-items: center; 
+    align-items: center;
     margin-right: 15px;
 }
 
@@ -425,19 +427,43 @@
 
 /* Eliminar las animaciones que ya no se usan */
 @keyframes shimmerHorizontal {
-    0% { background-position: 200% 50%; }
-    50% { background-position: 0% 50%; }
-    100% { background-position: 200% 50%; }
+    0% {
+        background-position: 200% 50%;
+    }
+
+    50% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
 }
 
 @keyframes shimmerHorizontalReverse {
-    0% { background-position: -200% 50%; }
-    50% { background-position: 0% 50%; }
-    100% { background-position: -200% 50%; }
+    0% {
+        background-position: -200% 50%;
+    }
+
+    50% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: -200% 50%;
+    }
 }
 
 @keyframes shimmerVertical {
-    0% { background-position: 50% 200%; }
-    50% { background-position: 50% 0%; }
-    100% { background-position: 50% 200%; }
+    0% {
+        background-position: 50% 200%;
+    }
+
+    50% {
+        background-position: 50% 0%;
+    }
+
+    100% {
+        background-position: 50% 200%;
+    }
 }

@@ -206,12 +206,12 @@ const contenidosUnidad = {
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                 Previo a la elaboración del presupuesto de inversión es medular que definas el <i class="keyWord">alcance del proyecto</i>; es decir, debes tener muy claros los requisitos, funciones, características, 
                 así como los resultados esperados del sistema o aplicación que desarrollarás y, con base en esto deberás realizar una planificación detallada de los activos, de los costos y gastos 
-                asociados con el arranque del proyecto.<br><br>
+                asociados con el desarrollo del proyecto.<br><br>
                 En el presupuesto de inversión se incluyen:
 
             </p><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">a.	Estimación de costos de mobiliario y equipo de oficina.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">a.	Estimación de costos de mobiliario y equipo de oficina</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Actualmente existe la opción de rentar oficinas equipadas; si no eliges dicha opción, haz una relación del mobiliario y equipo de oficina (escritorios, sillas, mesas para reuniones, 
@@ -220,7 +220,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">b.	Estimación de costos de recursos humanos.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">b.	Estimación de costos de recursos humanos</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Deberás hacer el cálculo de los costos asociados con el personal necesario (desarrolladores, diseñadores, testers, etc). para el desarrollo del proyecto. Por lo que tendrás que considerar
@@ -229,7 +229,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">c.	Estimación de costos de hardware y software.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">c.	Estimación de costos de hardware y software</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Deberás determinar la cantidad de dinero necesario para la adquisición de hardware y software que el proyecto requiere. Entre los recursos que tienes que considerar se encuentran: 
@@ -238,7 +238,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">d.	Estimación de costos de servicios externos.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">d.	Estimación de costos de servicios externos</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Si tu proyecto lo requiere, deberás calcular los costos de servicios externos como consultoría, entrenamiento, soporte técnico, servicios de nube, entre otros.
@@ -246,7 +246,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">e.	Estimación de costos de infraestructura y servicios públicos.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">e.	Estimación de costos de infraestructura y servicios públicos</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Considera los costos asociados con la infraestructura y los servicios públicos necesarios para el desarrollo del proyecto, como el espacio de oficina, electricidad, 
@@ -255,7 +255,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">f.	Estimación de gastos financieros.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">f.	Estimación de gastos financieros</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Si consigues financiamiento para tu proyecto, estima la cantidad de dinero que pagarás de intereses derivados del financiamiento.
@@ -263,10 +263,10 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">g.	Estimación de costos de marketing y promoción.</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">g.	Estimación de costos de marketing y promoción</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                        Deberás considerar los gastos relacionados con la promoción del proyecto y la adquisición de clientes, así como los gastos en publicidad, participación en eventos y actividades de marketing.
+                        En este apartado se consideran todos los gastos relacionados con la promoción y publicidad, la participación en eventos y otras actividades de marketing dirigidas a los clientes reales y potenciales. 
                     </p>
                 </div>
             </div><br>
@@ -393,7 +393,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                Recuerda que cada fuente de financiamiento tiene sus propias ventajas y desventajas, por lo que es importante analizar cuidadosamente tus opciones y tomar decisiones informadas para garantizar el éxito a largo plazo de tu proyecto.
+                Recuerda que cada fuente de financiamiento tiene sus propias ventajas y desventajas, por lo que es importante analizar cuidadosamente tus opciones y tomar decisiones informadas que beneficien al proyecto.
             </p>
         </div>
     </div>
@@ -408,7 +408,7 @@ const contenidosUnidad = {
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">4.2 Presupuestos de egresos</div>
         <div class="cardDesign clw border1Inf">
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                Un presupuesto de egresos, también conocido como presupuesto de gastos o presupuesto de salida, es un plan financiero que detalla todas las salidas de dinero que se espera tener durante un período de tiempo determinado. Este presupuesto puede ser mensual, trimestral, semestral o anual, dependiendo de tus necesidades. El presupuesto de egresos incluye:
+                Un presupuesto de egresos, también conocido como presupuesto de gastos o presupuesto de salida, es un plan financiero que detalla todas las salidas de dinero que se esperan tener durante un período de tiempo determinado. Este presupuesto puede ser mensual, trimestral, semestral o anual, dependiendo de tus necesidades. El presupuesto de egresos incluye:
             </p>
             <div class="shadow2 border1 clgreyl1">
                 <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">1. Gastos fijos</div>
@@ -442,7 +442,7 @@ const contenidosUnidad = {
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">4.2.1 Costos de desarrollo</div>
         <div class="cardDesign clw border1Inf">
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                Estos costos comprenden todos los gastos que implica desarrollar el proyecto informático. Algunos de los elementos que podrían considerarse como parte de dicho costo son:
+                Estos costos comprenden todos los costos que implica desarrollar el proyecto informático. Algunos de los elementos que podrían considerarse como parte de dicho costo son:
             </p>
             <div class="shadow2 border1 clgreyl1">
                 <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">1. Recursos humanos</div>
@@ -461,10 +461,10 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">3. Equipo y hardware</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">3. Depreciación del equipo y hardware</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                        La compra o alquiler de hardware, como servidores, computadoras, dispositivos móviles, así como cualquier equipo especializado requerido para el desarrollo y las pruebas.
+                        Para desarrollar el proyecto informático requieres servidores, computadoras, dispositivos móviles, así como equipo especializado. Considera que éstos se deprecian; es decir, van perdiendo valor conforme pasa el tiempo. Recuerda que la depreciación se considera un gasto sin que represente una salida de dinero. No olvides incluir la depreciación del equipo y software como parte del costo de desarrollo.
                     </p>
                 </div>
             </div><br>
@@ -516,20 +516,20 @@ const contenidosUnidad = {
                     </p>
                 </div>
             </div><br>
-            <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">10. Gastos operativos</div>
-                <div class="cardDesign clgreyl1 border1Inf">
-                    <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                        Otros gastos operativos generales que puedan surgir durante el desarrollo del proyecto, como servicios públicos, alquiler de espacio de oficina, suministros de oficina, etc.
-                    </p>
-                </div>
-            </div><br>
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                Es importante tener en cuenta que los costos de desarrollo pueden variar significativamente según la naturaleza y el alcance del proyecto, así como según la ubicación geográfica y las condiciones del mercado. Realiza una estimación detallada y precisa de estos costos al planificar cualquier proyecto informático.
+            Es importante tener en cuenta que los costos de desarrollo pueden variar significativamente según la naturaleza y el alcance del proyecto, así como según la ubicación geográfica y las condiciones del mercado. Realiza una estimación detallada y precisa de estos costos al planificar cualquier proyecto informático.
             </p>
-        </div>
-    </div>
-    `
+            </div>
+            </div>
+            `
+        // <div class="shadow2 border1 clgreyl1">
+        //     <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">10. Gastos operativos</div>
+        //     <div class="cardDesign clgreyl1 border1Inf">
+        //         <p class="clbktx textoDinamicoIdentificador textoReadingH2">
+        //             Otros gastos operativos generales que puedan surgir durante el desarrollo del proyecto, como servicios públicos, alquiler de espacio de oficina, suministros de oficina, etc.
+        //         </p>
+        //     </div>
+        // </div><br>
     },
     unidad4_2_2_gastos_venta: {
         id: "unidad4_2_2_gastos_venta",
@@ -652,7 +652,7 @@ const contenidosUnidad = {
                 <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">2. Renta y gastos de oficina</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                        Costo de la renta, arrendamiento de equipos de oficina, suministros de oficina, mantenimiento de instalaciones, servicios públicos, limpieza y seguridad.
+                        Lo que se paga de renta, arrendamiento de equipos de oficina, suministros de oficina, mantenimiento de instalaciones, servicios públicos, limpieza y seguridad.
                     </p>
                 </div>
             </div><br>
@@ -705,7 +705,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                Estos son solo algunos ejemplos de gastos de administración comunes. Es importante que cada empresa analice sus necesidades específicas y priorice sus inversiones en administración de acuerdo con sus objetivos comerciales y estrategias de crecimiento.
+                Estos son solo algunos ejemplos de gastos de administración comunes. Es importante identificar y hacer una lista detallada de los gastos de administración, en función de los objetivos y estrategias de crecimiento de la empresa.
             </p>
         </div>
     </div>
@@ -790,7 +790,7 @@ const contenidosUnidad = {
             <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">9. Gastos de valoración de activos y pasivos</div>
             <div class="cardDesign clgreyl1 border1Inf">
                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                    Los gastos relacionados con la valoración de activos y pasivos, como tasaciones, valoraciones de inversiones, valoración de propiedades, entre otros, se consideran gastos financieros.
+                    Los gastos relacionados con la valoración de activos y pasivos, como transacciones, valoraciones de inversiones, valoración de propiedades, entre otros, se consideran gastos financieros.
                 </p>
             </div>
         </div><br>
@@ -979,6 +979,7 @@ const contenidosUnidad = {
 </section>
   `
     },
+    //Actividad de aprendizaje 
     actividades_aprendizaje: {
         id: "actividades_aprendizaje",
         titulo: "Actividades de aprendizaje",
@@ -1032,9 +1033,9 @@ const contenidosUnidad = {
 };
 
 // Validar que todas las secciones tengan contenido válido
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     console.log("Validando secciones disponibles...");
-    
+
     // Verificar cada sección
     for (const key in contenidosUnidad) {
         if (contenidosUnidad.hasOwnProperty(key)) {
@@ -1057,19 +1058,19 @@ function activateNewComponents() {
         if (elems.length > 0) {
             var instances = M.Collapsible.init(elems);
         }
-        
+
         // Inicializar tooltips
         var elemsTooltip = document.querySelectorAll('.tooltipped');
         if (elemsTooltip.length > 0) {
             var instancesToolTip = M.Tooltip.init(elemsTooltip);
         }
-        
+
         // Inicializar modales
         var elemsModal = document.querySelectorAll('.modal');
         if (elemsModal.length > 0) {
             var instancesModal = M.Modal.init(elemsModal);
         }
-        
+
         // Inicializar tabs
         var elemsTabs = document.querySelectorAll('.tabs');
         if (elemsTabs.length > 0) {
@@ -1078,7 +1079,7 @@ function activateNewComponents() {
     } else {
         console.warn("Materialize no está disponible");
     }
-    
+
     // Verificar si la función reactivateZoomMaterialized existe antes de llamarla
     if (typeof reactivateZoomMaterialized === 'function') {
         // Reactive zoom para imágenes materializadas
@@ -1086,8 +1087,8 @@ function activateNewComponents() {
     } else {
         console.warn("La función reactivateZoomMaterialized no está disponible");
     }
-  }
-  
+}
+
 let tabsInitialized = false;
 
 // Función para inicializar las tabs
@@ -1129,7 +1130,7 @@ function cargarContenidoInicial() {
     if (contenidosUnidad.inicio) {
         contenedorParaElContenidoDeLaUnidad.innerHTML =
             contenidosUnidad.inicio.contenido;
-        
+
         // Inicializar las tabs después de cargar el contenido
         setTimeout(inicializarTabs, 100);
     }
@@ -1143,9 +1144,9 @@ function cargarContenido(seccionId) {
     // Evitar cargar la misma sección múltiples veces
     if (window.seccionActual === seccionId) {
         console.log("Ya está cargada esta sección:", seccionId);
-                return;
-            }
-            
+        return;
+    }
+
     console.log(`🔴 Cargando sección: ${seccionId}`);
 
     const contenedor = document.getElementById("lateralUnityContent");
@@ -1164,16 +1165,16 @@ function cargarContenido(seccionId) {
     try {
         // Limpiar contenido actual
         contenedor.innerHTML = '';
-        
+
         // Cargar nuevo contenido
         contenedor.innerHTML = seccion.contenido;
-        
+
         // Actualizar título
         document.title = `Unidad 4 - ${seccion.titulo || seccionId}`;
-        
+
         // Actualizar menú activo
         actualizarMenuActivo(seccionId);
-        
+
         // Inicializar tabs solo si es la sección de inicio
         if (seccionId === 'inicio') {
             setTimeout(() => {
@@ -1196,10 +1197,10 @@ function cargarContenido(seccionId) {
 
         // Scroll al inicio
         window.scrollTo(0, 0);
-        
+
         // Actualizar sección actual
         window.seccionActual = seccionId;
-        
+
         console.log(`🔴 Sección ${seccionId} cargada exitosamente`);
     } catch (error) {
         console.error("🔴 Error al cargar contenido:", error);
@@ -1219,7 +1220,7 @@ function actualizarMenuActivo(seccionId) {
     if (elementoActivo) {
         elementoActivo.classList.add('activeLinkOptionsContentUnit4');
     }
-    
+
     // Actualizar también para elementos móviles
     document.querySelectorAll('.mobileOption[seccion-id]').forEach(el => {
         if (el.getAttribute('seccion-id') === seccionId) {
@@ -1256,7 +1257,7 @@ function handleMenuClick(event) {
 
     console.log(`🔴 Clic en menú:`, seccionId);
     cargarContenido(seccionId);
-    
+
     // Si estamos en móvil, cerrar el sidenav
     const instance = M.Sidenav.getInstance(document.querySelector('#slide-out'));
     if (instance) {
@@ -1265,9 +1266,9 @@ function handleMenuClick(event) {
 }
 
 // Inicialización cuando el DOM está listo
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     console.log("🔴 DOM completamente cargado");
-    
+
     // Configurar eventos del menú desktop
     const menuDesktop = document.getElementById("lateralUnityMenuSectionContainer");
     if (menuDesktop) {
@@ -1276,7 +1277,7 @@ document.addEventListener("DOMContentLoaded", function() {
         // Agregar nuevo evento
         menuDesktop.addEventListener("click", handleMenuClick);
     }
-    
+
     // Configurar eventos del menú móvil
     const menuMobileContainers = document.querySelectorAll(".mobileOptionsContainer");
     menuMobileContainers.forEach(container => {
@@ -1285,8 +1286,7 @@ document.addEventListener("DOMContentLoaded", function() {
         // Agregar nuevo evento
         container.addEventListener("click", handleMenuClick);
     });
-    
+
     // Cargar la sección de inicio por defecto
     setTimeout(() => cargarContenido("inicio"), 100);
 });
-  

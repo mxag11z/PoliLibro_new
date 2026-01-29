@@ -1,9 +1,9 @@
 const contenidosUnidad = {
-	inicio: {
-		id: "inicio",
-		titulo: "Inicio",
-		type: "contenido",
-		contenido: `
+    inicio: {
+        id: "inicio",
+        titulo: "Inicio",
+        type: "contenido",
+        contenido: `
   <!--Menu para los contenidos en tiempo real-->
   <div class="mainTabsContent" id="tabsContentID">
       <ul id="tabs-swipe-demo" class="tabs clgreyl2 shadow4">
@@ -103,12 +103,12 @@ const contenidosUnidad = {
       </div>
   
   </div>`,
-	},
-	introduccion: {
-		id: "introduccion",
-		titulo: "Introducción",
-		type: "contenido",
-		contenido: `
+    },
+    introduccion: {
+        id: "introduccion",
+        titulo: "Introducción",
+        type: "contenido",
+        contenido: `
     <div class="shadow4 border1 clw">
           <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">Introducción</div>
           <div class="cardDesign clw border1Inf">
@@ -133,12 +133,12 @@ const contenidosUnidad = {
               </span> 
           </div>
   </div>`,
-	},
-	estadosFinancierosProforma: {
-		id: "estadosFinancierosProforma",
-		titulo: "5.1 Integración de estados financieros proforma",
-		type: "contenido",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    estadosFinancierosProforma: {
+        id: "estadosFinancierosProforma",
+        titulo: "5.1 Integración de estados financieros proforma",
+        type: "contenido",
+        contenido: `<div class="shadow4 border1 clw">
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">
             5.1 Integración de estados financieros proforma
         </div>
@@ -156,7 +156,7 @@ const contenidosUnidad = {
                 </div>
             </div><br>
             <div class="shadow2 border1 clgreyl1">
-                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">b. Balance general proforma</div>
+                <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">b. Estado de situación financiera o Estado de posición financiera</div>
                 <div class="cardDesign clgreyl1 border1Inf">
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         - Muestra la situación financiera futura de la empresa con base en los activos, pasivos y capital proyectados.
@@ -212,7 +212,7 @@ const contenidosUnidad = {
                     <li>
                         <div class="step-card">
                             <div class="step-number">4</div>
-                            Proyección del balance general:
+                            Proyección del estado de situación financiera:
                         </div>
                         <ul class="browser-default clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
                             <li>Proyectar activos, incluyendo efectivo, cuentas por cobrar, inventarios y activos fijos.</li>
@@ -255,12 +255,12 @@ const contenidosUnidad = {
             </div>            
         </div>
     </div>`,
-	},
-	estadoResultados: {
-		id: "estadoResultados",
-		titulo: "5.1.1 Estado de resultados",
-		type: "contenido",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    estadoResultados: {
+        id: "estadoResultados",
+        titulo: "5.1.1 Estado de resultados",
+        type: "contenido",
+        contenido: `<div class="shadow4 border1 clw">
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">
             5.1.1 Estado de resultados
         </div>
@@ -324,7 +324,7 @@ const contenidosUnidad = {
                             Cálculo de los gastos operativos:
                         </div>
                         <ul class="browser-default clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
-                            <li>Estima los gastos operativos basándote en las proyecciones de costos.</li>
+                            <li>Estima los gastos operativos basándote en las proyecciones de gastos.</li>
                         </ul>
                     </li>
                     <li>
@@ -369,25 +369,25 @@ const contenidosUnidad = {
                             Cálculo de la utilidad neta:
                         </div>
                         <ul class="browser-default clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
-                            <li>Resta los impuestos de la utilidad antes de impuestos y así obtendrás la utilidad neta. (Robinson, 2020)</li>
+                            <li>Resta los impuestos de la utilidad antes de impuestos y así obtendrás la utilidad neta (Robinson, 2020)</li>
                         </ul>
                     </li>
                 </ol>
             </div>            
         </div>
     </div>`,
-	},
-	flujosEfectivo: {
-		id: "flujosEfectivo",
-		titulo: "5.2 Cálculo de los flujos netos de efectivo",
-		type: "contenido",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    flujosEfectivo: {
+        id: "flujosEfectivo",
+        titulo: "5.2 Cálculo de los flujos netos de efectivo (FNE)",
+        type: "contenido",
+        contenido: `<div class="shadow4 border1 clw">
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">
-            5.2 Cálculo de los flujos netos de efectivo
+            5.2 Cálculo de los flujos netos de efectivo (FNE)
         </div>
         <div class="cardDesign clw border1Inf">
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                El cálculo de los flujos netos de efectivo es fundamental para que evalúes la liquidez de una empresa y su capacidad para generar efectivo; permite ver la capacidad de pago de la empresa para hacer frente a las obligaciones financieras que contrajo. Aunque está vinculado al estado de resultados, su objetivo no es mostrar utilidades, sino dinero disponible o déficit en caja. Se elabora mediante la proyección de las entradas y salidas de efectivo a lo largo de un período específico.
+                El cálculo de los flujos netos de efectivo (FNE) es fundamental para que evalúes la liquidez de una empresa y su capacidad para generar efectivo; permite ver la capacidad de pago de la empresa para hacer frente a las obligaciones financieras que contrajo. Aunque está vinculado al estado de resultados, su objetivo no es mostrar utilidades, sino dinero disponible o déficit en caja. Se elabora mediante la proyección de las entradas y salidas de efectivo a lo largo de un período específico.
             </p>
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                 Pasos para calcular los flujos netos de efectivo:
@@ -400,9 +400,9 @@ const contenidosUnidad = {
                             Determina las entradas de efectivo:
                         </div>
                         <ul class="browser-default clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
-                            <li>Ventas en efectivo: Proyectar las ventas que se realizarán en efectivo.</li>
-                            <li>Cobro de cuentas por cobrar: Estima los cobros de ventas a crédito.</li>
-                            <li>Otros ingresos: Incluye cualquier otra entrada de efectivo, como intereses, dividendos o venta de activos.</li>
+                            <li>Ventas en efectivo: proyectar las ventas que se realizarán en efectivo.</li>
+                            <li>Cobro de cuentas por cobrar: estimar los cobros de ventas a crédito.</li>
+                            <li>Otros ingresos: incluye cualquier otra entrada de efectivo, como intereses, dividendos o venta de activos.</li>
                         </ul>
                     </li>
                     <li>
@@ -411,12 +411,12 @@ const contenidosUnidad = {
                             Determina las salidas de efectivo:
                         </div>
                         <ul class="browser-default clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
-                            <li>Compras en efectivo: Estima las compras de inventario y otros bienes que se pagarán en efectivo.</li>
-                            <li>Pagos de cuentas por pagar: Estima los pagos a proveedores.</li>
-                            <li>Gastos operativos: Incluye gastos como salarios, renta, servicios públicos y otros costos operativos.</li>
-                            <li>Gastos de capital: Estima las compras de activos fijos.</li>
-                            <li>Pagos de deuda: Si fuera el caso, estima los pagos de principal e intereses que se pagarán.</li>
-                            <li>Impuestos: Estima el pago de impuestos.</li>
+                            <li>Compras en efectivo: estima las compras de inventario y otros bienes que se pagarán en efectivo.</li>
+                            <li>Pagos de cuentas por pagar: estima los pagos a proveedores.</li>
+                            <li>Gastos operativos: incluye gastos como salarios, renta, servicios públicos y otros costos operativos.</li>
+                            <li>Gastos de capital: estima las compras de activos fijos.</li>
+                            <li>Pagos de deuda: si fuera el caso, estima los pagos de principal e intereses que se pagarán.</li>
+                            <li>Impuestos: estima el pago de impuestos.</li>
                         </ul>
                     </li>
                     <li>
@@ -431,8 +431,7 @@ const contenidosUnidad = {
                 </ol>
             </div>            
             <br>
-            <div class="shadow2 border1 clw">
-                <!-- Tabla: Entradas de Efectivo -->
+            <!-- <div class="shadow2 border1 clw">
                 <table class="striped highlight responsive-table clw border1 shadow2">
                     <thead>
                         <tr>
@@ -462,8 +461,6 @@ const contenidosUnidad = {
             </div>
             <br>
             <div class="shadow2 border1 clw">
-    
-                <!-- Tabla: Salidas de Efectivo -->
                 <table class="striped highlight responsive-table clw border1 shadow2">
                     <thead>
                         <tr>
@@ -505,7 +502,6 @@ const contenidosUnidad = {
             </div>
             <br>
             <div class="shadow2 border1 clw">
-                <!-- Tabla: Flujo Neto de Efectivo -->
                 <table class="striped highlight responsive-table clw border1 shadow2">
                     <thead>
                         <tr>
@@ -527,29 +523,82 @@ const contenidosUnidad = {
                             <td class="textoStandarTable"><b>-$30,000</b></td>
                         </tr>
                     </tbody>
+                </table> 
+            </div> --> 
+            <div class="shadow2 border1 clw">
+                <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">
+                    Flujos netos de efectivo proyectados para el año 2027
+                </div>
+                <table class="striped highlight responsive-table clw border1 shadow2">
+                    <body>
+                        <tr>
+                            <th class="clbktx textoStandarTable"><b>INGRESOS (entradas de efectivo)</b></th>
+                            <th class="clbktx textoStandarTable"><b>$370,000</b></th>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Ventas en efectivo</td>
+                            <td class="textoStandarTable">$150,000</td>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Cobros de cuentas por cobrar</td>
+                            <td class="textoStandarTable">$200,000</td>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Otros ingresos</td>
+                            <td class="textoStandarTable">$20,000</td>
+                        </tr>
+                        <tr>
+                            <th class="clbktx textoStandarTable"><b>EGRESOS (salidas de efectivo)</b></th>
+                            <th class="clbktx textoStandarTable"><b>$400,000</b></th>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Compras en efectivo</td>
+                            <td class="textoStandarTable">$100,000</td>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Pagos a cuentas por pagar</td>
+                            <td class="textoStandarTable">$110,000</td>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Gastos operativos</td>
+                            <td class="textoStandarTable">$80,000</td>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Pagos de deuda</td>
+                            <td class="textoStandarTable">$90,000</td>
+                        </tr>
+                        <tr>
+                            <td class="textoStandarTable">Impuestos</td>
+                            <td class="textoStandarTable">$20,000</td>
+                        </tr>
+                        <tr>
+                            <th class="clbktx textoStandarTable"><b>FLUJO NETO DE EFECTIVO</b></th>
+                            <th class="clbktx textoStandarTable"><b>$-30,000</b></th>
+                        </tr>
+                    </tbody>
                 </table>
             </div>
             <br>
             <blockquote class="clgreyl1 clgreytx textoDinamicoIdentificador textoReadingH2">
-                En este ejemplo, la empresa proyecta un flujo neto de efectivo negativo de $30,000 para el año 2024. Esto indica que las salidas de efectivo superan las entradas, lo que podría sugerir la necesidad de financiamiento adicional o ajustes en las operaciones (Brealey, 2020).
+                En este ejemplo, la empresa proyecta un flujo neto de efectivo negativo de $30,000 para el año 2027. Esto indica que las salidas de efectivo superan las entradas, lo que podría sugerir la necesidad de financiamiento adicional o ajustes en las operaciones (Brealey, 2020).
             </blockquote>
         </div>
     </div>
     
     `,
-	},
-	indicadoresFinancieros: {
-		id: "indicadoresFinancieros",
-		titulo:
-			"5.3 Indicadores financieros de evaluación de proyectos informáticos",
-		type: "contenido",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    indicadoresFinancieros: {
+        id: "indicadoresFinancieros",
+        titulo:
+            "5.3 Indicadores financieros de evaluación de proyectos informáticos",
+        type: "contenido",
+        contenido: `<div class="shadow4 border1 clw">
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">
             5.3 Indicadores financieros de evaluación de proyectos informáticos
         </div>
         <div class="cardDesign clw border1Inf">
             <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                Evaluar proyectos informáticos requiere que comprendas en forma clara los indicadores financieros que pueden medir su viabilidad, rentabilidad y eficiencia. A continuación, encontrarás algunos de los indicadores financieros más comunes utilizados en la evaluación de proyectos informáticos:
+                Existen métodos e indicadores financieros que nos permiten evaluar si es conveniente o no invertir en un determinado proyecto. A continuación encontrarás algunos de los indicadores financieros más comunes en la evaluación de proyectos:
             </p>
             <div class="shadow2 border1 clgreyl1">
                 <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">5.3.1 Retorno de la inversión (ROI)</div>
@@ -559,20 +608,20 @@ const contenidosUnidad = {
                     </p>
                     <div class="material-card">
                         <div class="text-left">
-                            Su fórmula es:
+                            Fórmula:
                         </div>
                         <div class="formula-right">
-                            ROI = <span style="font-style: italic;">Beneficio Neto</span> / <span style="font-style: italic;">Inversión Inicial</span> &times; 100
+                            ROI = <span style="font-style: italic;">(Beneficio Neto</span> / <span style="font-style: italic;">Inversión Inicial)</span> &times; 100
                         </div>
                         <div class="details-card">
                             <div class="detail-item">
-                                <span>ROI:</span> Retorno sobre la Inversión.
+                                <span>ROI:</span> retorno sobre la inversión
                             </div>
                             <div class="detail-item">
-                                <span>Beneficio Neto:</span> Ganancia total después de restar todos los costos.
+                                <span>Beneficio neto:</span> ganancia total después de restar todos los costos
                             </div>
                             <div class="detail-item">
-                                <span>Inversión Inicial:</span> Cantidad total de dinero invertido al comienzo.
+                                <span>Inversión inicial:</span> cantidad total de dinero invertido al comienzo
                             </div>
                         </div>
                     </div>
@@ -599,14 +648,14 @@ const contenidosUnidad = {
                                     Identificar los costos y beneficios
                                 </div>
                                 <ul class="browser-default clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
-                                    <li><b>Costos:</b> Considera todos los costos y gastos relacionados con el proyecto, tanto directos como indirectos, por ejemplo, costos de desarrollo, implementación, mantenimiento y operación.</li>
-                                    <li><b>Beneficios:</b> Incluye todos los ingresos o ventas y algún otro ingreso derivado del proyecto.</li>
+                                    <li><b>Costos:</b> considera todos los costos y gastos relacionados con el proyecto, tanto directos como indirectos, por ejemplo, costos de desarrollo, implementación, mantenimiento y operación.</li>
+                                    <li><b>Beneficios:</b> incluye todos los ingresos o ventas y algún otro ingreso derivado del proyecto.</li>
                                 </ul>
                             </li>
                             <li>
                                 <div class="step-card">
                                     <div class="step-number">2</div>
-                                    Calcula el valor presente
+                                    Calcula el valor presente de los costos y los beneficios
                                 </div>
                                 <p class="clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">
                                     Convierte los costos y beneficios futuros del proyecto a su valor presente utilizando una tasa de descuento apropiada.
@@ -616,7 +665,7 @@ const contenidosUnidad = {
                                         Fórmula del valor presente (VP):
                                     </div>
                                     <div class="formula-right">
-                                        VP = <span style="font-style: italic;">Flujo de Efectivo Futuro</span> / (1 + <span style="font-style: italic;">r</span>)<sup>t</sup>
+                                        VP = <span style="font-style: italic;">Flujo de efectivo futuro</span> / (1 + <span style="font-style: italic;">r</span>)<sup>t</sup>
                                     </div>
                                     <div class="details-card">
                                         <div class="detail-item">
@@ -636,8 +685,11 @@ const contenidosUnidad = {
                                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                                     Resta el valor presente de los costos del valor presente de los beneficios.
                                 </p>
+                                <p class="clbktx textoDinamicoIdentificador textoReadingH2">
+                                    Fórmula:
+                                </p>
                                 <blockquote class="clgreyl1 clgreytx textoDinamicoIdentificador textoReadingH2">
-                                    Fórmula del CBN: CBN = VP de los Beneficios − VP de los costos
+                                    CBN = VP de los Beneficios − VP de los costos
                                 </blockquote>
                                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                                     Un CBN positivo te indica que los beneficios superan los costos, mientras que un CBN negativo sugiere lo contrario.
@@ -649,26 +701,26 @@ const contenidosUnidad = {
                                     Calcula la relación costo-beneficio (RCB)
                                 </div>
                                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                                    Divide el valor presente de los beneficios entre el valor presente de los costos.
+                                    Divide el valor presente de los costos entre el valor presente de los beneficios
                                 </p>
                                 <div class="material-card">
                                     <div class="text-left">
-                                        Su fórmula es:
+                                        Fórmula:
                                     </div>
                                     <div class="formula-right">
-                                        RCB = <span style="font-style: italic;">VP de los Beneficios</span> / <span style="font-style: italic;">VP de los Costos</span>
+                                        RCB = <span style="font-style: italic;">VP de los costos</span> / <span style="font-style: italic;">Valor presente de los beneficios</span>
                                     </div>
                                     <div class="details-card">
                                         <div class="detail-item">
-                                            <span>VP de los Beneficios:</span> Valor Presente de los beneficios esperados.
+                                            <span>VP de los beneficios:</span> valor presente de los beneficios esperados
                                         </div>
                                         <div class="detail-item">
-                                            <span>VP de los Costos:</span> Valor Presente de los costos asociados.
+                                            <span>VP de los costos:</span> valor presente de los costos esperados
                                         </div>
                                     </div>
                                 </div>
                                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                                    Una RCB mayor a 1 indica que los beneficios superan a los costos y el proyecto puede llevarse a cabo; de lo contrario, se rechazaría (Boardman, 2018).
+                                    Una RCB menor a 1 indica que los costos son menores que los beneficios y el proyecto podría aceptarse; de lo contrario, se rechazaría (Baca, 2017).
                                 </p>
                             </li>
                         </ol>
@@ -679,52 +731,52 @@ const contenidosUnidad = {
             <div class="shadow2 border1 clgreyl1">
                 <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">5.3.3 Valor presente neto (VPN) y Tasa interna de retorno (TIR)</div>
                 <div class="cardDesign clgreyl1 border1Inf">
-                    <p class="clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">1. Valor presente neto (VPN)</p>
+                    <p class="clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn" style="font-weight: 700;>1. Valor presente neto (VPN)</p>
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Es la diferencia entre el valor presente de los flujos de efectivo futuros y la inversión inicial.
                     </p>
                     <div class="material-card">
                         <div class="text-left">
-                            Su fórmula es:
+                            Fórmula:
                         </div>
                         <div class="formula-right">
-                            VAN = &Sigma; <span style="font-style: italic;">Flujo de Efectivo</span>(t) / (1 + <span style="font-style: italic;">r</span>)<sup>t</sup> - <span style="font-style: italic;">Inversión Inicial</span>
+                            VAN = &Sigma; <span style="font-style: italic;">Flujo de efectivo</span>(t) / (1 + <span style="font-style: italic;">r</span>)<sup>t</sup> - <span style="font-style: italic;">inversión inicial</span>
                         </div>
                         <div class="details-card">
                             <div class="detail-item">
-                                <span>&Sigma;:</span> Suma de los flujos de efectivo futuros.
+                                <span>&Sigma;:</span> suma de los flujos de efectivo futuros
                             </div>
                             <div class="detail-item">
-                                <span>r:</span> Es la tasa de descuento.
+                                <span>r:</span> es la tasa de descuento
                             </div>
                             <div class="detail-item">
-                                <span>Inversión Inicial:</span> Cantidad total de dinero invertido al comienzo.
+                                <span>inversión inicial:</span> cantidad total de dinero invertido al comienzo
                             </div>
                         </div>
                     </div>                    
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Un VPN positivo indica que el proyecto generará un valor por encima de su costo, mientras que un VPN negativo sugiere que el proyecto no debe aceptarse, ya que no es rentable.
                     </p>
-                    <p class="clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn">2. Tasa interna de retorno (TIR)</p>
+                    <p class="clbktx textoDinamicoIdentificador textoReadingH2 textBoldOwn" style="font-weight: 700;">2. Tasa interna de retorno (TIR)</p>
                     <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                         Es la tasa de descuento que hace que el VPN del proyecto sea igual a cero.
                     </p>
                     <div class="material-card">
                         <div class="text-left">
-                            Su fórmula es:
+                            Fórmula:
                         </div>
                         <div class="formula-right">
-                            0 = &Sigma; <span style="font-style: italic;">Flujo de Efectivo</span>(t) / (1 + <span style="font-style: italic;">TIR</span>)<sup>t</sup> - <span style="font-style: italic;">Inversión Inicial</span>
+                            0 = &Sigma; <span style="font-style: italic;">Flujo de efectivo</span>(t) / (1 + <span style="font-style: italic;">TIR</span>)<sup>t</sup> - <span style="font-style: italic;">inversión inicial</span>
                         </div>
                         <div class="details-card">
                             <div class="detail-item">
-                                <span>&Sigma;:</span> Suma de los flujos de efectivo futuros.
+                                <span>&Sigma;:</span> suma de los flujos de efectivo futuros
                             </div>
                             <div class="detail-item">
-                                <span>TIR:</span> Es la tasa interna de retorno.
+                                <span>TIR:</span> es la tasa interna de retorno
                             </div>
                             <div class="detail-item">
-                                <span>Inversión Inicial:</span> Cantidad total de dinero invertido al comienzo.
+                                <span>inversión inicial:</span> cantidad total de dinero invertido al comienzo
                             </div>
                         </div>
                     </div>                    
@@ -736,12 +788,12 @@ const contenidosUnidad = {
         </div>
     </div>
     `,
-	},
-	matrizAnalisis: {
-		id: "matrizAnalisis",
-		titulo: "5.4 Matriz de análisis integral para la toma de decisiones",
-		type: "contenido",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    matrizAnalisis: {
+        id: "matrizAnalisis",
+        titulo: "5.4 Matriz de análisis integral para la toma de decisiones",
+        type: "contenido",
+        contenido: `<div class="shadow4 border1 clw">
         <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">
             5.4 Matriz de análisis integral para la toma de decisiones
         </div>
@@ -767,12 +819,12 @@ const contenidosUnidad = {
         </div>
     </div>
     `
-	},
-		materialApoyo: {
-			id: "materialApoyo",
-			titulo: "Material de apoyo",
-			type: "contenido",
-			contenido: `<section class="containerActividadAprendizajeFather">
+    },
+    materialApoyo: {
+        id: "materialApoyo",
+        titulo: "Material de apoyo",
+        type: "contenido",
+        contenido: `<section class="containerActividadAprendizajeFather">
     <div class="textoTitulo clbktx">Material de apoyo</div>
     <div class="shadow4 border1 clw">
         <div class="cardDesign clw border1Inf">
@@ -788,12 +840,12 @@ const contenidosUnidad = {
         </div>
     </div>
 </section>`
-		},
-		actividadesAprendizaje: {
-			id: "actividadesAprendizaje",
-			titulo: "Actividades de aprendizaje",
-			type: "contenido",
-			contenido: `<section class="containerActividadAprendizajeFather">
+    },
+    actividadesAprendizaje: {
+        id: "actividadesAprendizaje",
+        titulo: "Actividades de aprendizaje",
+        type: "contenido",
+        contenido: `<section class="containerActividadAprendizajeFather">
     <div class="textoTitulo clbktx">Material de apoyo</div>
     <div class="shadow4 border1 clw">
         <div class="cardDesign clw border1Inf">
@@ -809,12 +861,12 @@ const contenidosUnidad = {
         </div>
     </div>
 </section>`
-		},
-		cierre: {
-			id: "cierre",
-			titulo: "Cierre de la unidad temática",
-			type: "contenido",
-			contenido: `<div class="shadow4 border1 clw">
+    },
+    cierre: {
+        id: "cierre",
+        titulo: "Cierre de la unidad temática",
+        type: "contenido",
+        contenido: `<div class="shadow4 border1 clw">
       <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">Cierre de la unidad temática</div>
       <div class="cardDesign clw border1Inf">
           <p class="clbktx textoDinamicoIdentificador textoReadingH2">
@@ -838,7 +890,7 @@ const contenidosUnidad = {
           </span>
       </div>
   </div>`
-	}
+    }
 };
 
 // Variable global para rastrear la sección actual
@@ -870,16 +922,16 @@ function cargarContenido(seccionId) {
     try {
         // Limpiar contenido actual
         contenedor.innerHTML = '';
-        
+
         // Cargar nuevo contenido
         contenedor.innerHTML = seccion.contenido;
-        
+
         // Actualizar título
         document.title = `Unidad 5 - ${seccion.titulo || seccionId}`;
-        
+
         // Actualizar menú activo
         actualizarMenuActivo(seccionId);
-        
+
         // Inicializar tabs solo si es la sección de inicio
         if (seccionId === 'inicio') {
             setTimeout(() => {
@@ -902,10 +954,10 @@ function cargarContenido(seccionId) {
 
         // Scroll al inicio
         window.scrollTo(0, 0);
-        
+
         // Actualizar sección actual
         window.seccionActual = seccionId;
-        
+
         console.log(`🔴 Sección ${seccionId} cargada exitosamente`);
     } catch (error) {
         console.error("🔴 Error al cargar contenido:", error);
@@ -925,12 +977,12 @@ function actualizarMenuActivo(seccionId) {
     if (elementoActivo) {
         elementoActivo.classList.add('activeLinkOptionsContentUnit5');
     }
-    
+
     // Actualizar también para elementos móviles
     document.querySelectorAll('.mobileOption[seccion-id]').forEach(el => {
         if (el.getAttribute('seccion-id') === seccionId) {
             el.classList.add('activeButtonTextLateral');
-		} else {
+        } else {
             el.classList.remove('activeButtonTextLateral');
         }
     });
@@ -962,7 +1014,7 @@ function handleMenuClick(event) {
 
     console.log(`🔴 Clic en menú:`, seccionId);
     cargarContenido(seccionId);
-    
+
     // Si estamos en móvil, cerrar el sidenav
     const instance = M.Sidenav.getInstance(document.querySelector('#slide-out'));
     if (instance) {
@@ -971,9 +1023,9 @@ function handleMenuClick(event) {
 }
 
 // Inicialización cuando el DOM está listo
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     console.log("🔴 DOM completamente cargado");
-    
+
     // Configurar eventos del menú desktop
     const menuDesktop = document.getElementById("lateralUnityMenuSectionContainer");
     if (menuDesktop) {
@@ -982,7 +1034,7 @@ document.addEventListener("DOMContentLoaded", function() {
         // Agregar nuevo evento
         menuDesktop.addEventListener("click", handleMenuClick);
     }
-    
+
     // Configurar eventos del menú móvil
     const menuMobileContainers = document.querySelectorAll(".mobileOptionsContainer");
     menuMobileContainers.forEach(container => {
@@ -991,7 +1043,7 @@ document.addEventListener("DOMContentLoaded", function() {
         // Agregar nuevo evento
         container.addEventListener("click", handleMenuClick);
     });
-    
+
     // Cargar la sección de inicio por defecto
     setTimeout(() => cargarContenido("inicio"), 100);
 });

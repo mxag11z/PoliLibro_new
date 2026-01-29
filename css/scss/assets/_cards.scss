@@ -1,0 +1,443 @@
+//Diseño de la card base
+.cardDesign {
+	width: 100%;
+	height: auto;
+	padding: 20px 30px;
+}
+
+
+@media (min-width: 768px) {
+	.cardDesign{
+        padding: 20px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .cardDesign{
+        padding: 15px !important;
+    }
+}
+
+//Diseño de la card para cuando tenemos exceso de texto
+.cardDesignFullText {
+	width: 100%;
+	height: auto;
+	padding: 20px 30px;
+}
+
+@media (min-width: 768px) {
+	.cardDesignFullText{
+        padding: 20px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .cardDesignFullText{
+        padding: 10px !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .cardDesignFullText{
+        padding: 10px 6px !important;
+    }
+}
+
+//Contenedor de las cards
+.cardDesignFather {
+	width: 100%;
+	height: auto;
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: auto;
+	padding: 20px 30px;
+	gap: 20px;
+}
+
+@media (max-width: 800px) {
+    .cardDesignFather{
+        padding: 20px;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cardDesignFather{
+        padding: 10px;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .cardDesignFather{
+        padding: 5px;
+        gap: 10px;
+    }
+}
+
+//Cards de las unidades (Seccion del polilibro)
+.unitCardsContainerFather {
+	height: auto;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+
+.unitCardsContainer {
+	display: grid;
+	grid-template-columns: 1fr .2fr 1fr; /* 3 columnas para incluir conectores */
+	grid-template-rows: auto;
+	padding: 30px 100px;
+	width: 100%;
+	height: auto;
+}
+
+/* Estilos para los conectores con gradientes sutiles */
+.connector-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: auto; // Reducido de 160px a 60px para un espaciado más compacto
+}
+
+/* Estilos base para conectores */
+.connector-base {
+    z-index: 1;
+    position: relative;
+    background-color: #ccc;
+    background-image: none;
+}
+
+/* Conectores horizontales */
+.connector-horizontal-right {
+    @extend .connector-base;
+    height: 25px;
+    width: 100%;
+    background-color: #ccc;
+
+    &::after {
+        content: '';
+        position: absolute;
+        right: -18px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 0;
+        height: 0;
+        border-top: 25px solid transparent;
+        border-bottom: 25px solid transparent;
+        border-left: 35px solid #ccc;
+    }
+}
+
+.connector-horizontal-left {
+    @extend .connector-base;
+    height: 25px;
+    width: 100%;
+    background-color: #ccc;
+
+    &::before {
+        content: '';
+        position: absolute;
+        left: -18px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 0;
+        height: 0;
+        border-top: 25px solid transparent;
+        border-bottom: 25px solid transparent;
+        border-right: 35px solid #ccc;
+    }
+}
+
+/* Conectores verticales */
+.connector-vertical {
+    @extend .connector-base;
+    width: 25px;
+    height: 50px;
+    background-color: #ccc !important;
+
+    &::after {
+        content: '';
+        position: absolute;
+        bottom: -18px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 0;
+        border-left: 25px solid transparent;
+        border-right: 25px solid transparent;
+        border-top: 35px solid #ccc;
+    }
+}
+
+/* Asignar las clases correctas a los conectores según el flujo */
+#connector-1-2 { 
+    @extend .connector-horizontal-right;
+}
+#connector-3-4 { 
+    @extend .connector-horizontal-left;
+}
+#connector-5-6 { 
+    @extend .connector-horizontal-right;
+}
+
+/* Estilos para las celdas vacías */
+.empty-cell {
+	grid-column: span 1;
+}
+
+/* Ajustes para las cards */
+.cardUnit {
+	height: 160px;
+	padding: 25px 20px 20px 20px;
+	display: flex;
+	justify-content: flex-start;
+	align-items: flex-start;
+	flex-direction: column;
+	transition: all .2s ease;
+	cursor: pointer;
+}
+
+.linkContainer {
+	width: 100%;
+	height: auto;
+}
+
+/* Posicionamiento específico de las cards */
+#a1Link { grid-column: 1; grid-row: 1; }
+#a2Link { grid-column: 3; grid-row: 1; }
+#a3Link { grid-column: 3; grid-row: 3; }
+#a4Link { grid-column: 1; grid-row: 3; }
+#a5Link { grid-column: 1; grid-row: 5; }
+#a6Link { grid-column: 3; grid-row: 5; }
+
+/* Colores de las cards */
+#a1 {
+	border-bottom: 20px #9CD1B8 solid;
+	&:hover {
+		padding: 10px 20px 20px 20px;
+		border-bottom: 40px #6BA08D solid;
+	}
+}
+#a2 {
+	border-bottom: 20px #E99DA5 solid;
+	&:hover {
+		padding: 10px 20px 20px 20px;
+		border-bottom: 40px #D77A86 solid;
+	}
+}
+#a3 {
+	border-bottom: 20px #B19CD9 solid;
+	&:hover {
+		padding: 10px 20px 20px 20px;
+		border-bottom: 40px #9A83C9 solid;
+	}
+}
+#a4 {
+	border-bottom: 20px #F0A399 solid;
+	&:hover {
+		padding: 10px 20px 20px 20px;
+		border-bottom: 40px #D77A70 solid;
+	}
+}
+#a5 {
+	border-bottom: 20px #A7B4DB solid;
+	&:hover {
+		padding: 10px 20px 20px 20px;
+		border-bottom: 40px #8896C7 solid;
+	}
+}
+
+/* Nueva card para Proyecto Final */
+#a6 {
+	border-bottom: 20px #7BA7CC solid;
+	&:hover {
+		padding: 10px 20px 20px 20px;
+		border-bottom: 40px #61829d solid;
+	}
+}
+
+@media (max-width: 1200px) {
+	.unitCardsContainer {
+		padding: 20px 50px;
+	}
+}
+
+@media (max-width: 900px) {
+    .unitCardsContainer {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 10px;
+    }
+    
+    /* Reposicionar todos los elementos en una sola columna */
+    #a1Link { grid-column: 1; grid-row: 1; }
+    #connector-1-2 { grid-column: 1; grid-row: 2; }
+    #a2Link { grid-column: 1; grid-row: 3; }
+    #connector-2-3 { grid-column: 1; grid-row: 4; }
+    #a3Link { grid-column: 1; grid-row: 5; }
+    #connector-3-4 { grid-column: 1; grid-row: 6; }
+    #a4Link { grid-column: 1; grid-row: 7; }
+    #connector-4-5 { grid-column: 1; grid-row: 8; }
+    #a5Link { grid-column: 1; grid-row: 9; }
+    #connector-5-6 { grid-column: 1; grid-row: 10; }
+    #a6Link { grid-column: 1; grid-row: 11; }
+
+    /* Ajustar todos los conectores para que sean verticales */
+    .connector-horizontal-right,
+    .connector-horizontal-left,
+    .connector-vertical {
+        height: 35px;
+        width: 25px;
+        margin: 10px auto;
+        background-color: #ccc;
+        background-image: none;
+        transform: rotate(0deg);
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 25px solid transparent;
+            border-right: 25px solid transparent;
+            border-top: 35px solid #ccc;
+        }
+
+        &::before {
+            display: none;
+        }
+    }
+
+    /* Ajustar el contenedor de conectores en móvil */
+    .connector-container {
+        height: 45px; // Altura ajustada para el conector + flecha
+        width: 100%;
+        margin: 5px 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (min-width: 901px) {
+    .connector-horizontal-right,
+    .connector-horizontal-left {
+        bottom: -60px;
+    }
+    
+    .connector-vertical {
+        bottom: auto;
+    }
+}
+
+/*container de cards*/
+.cardDesign_container{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	grid-template-rows: auto;
+	height: auto;
+
+	@media (max-width: 1200px) {
+		&{
+			display: grid;
+			grid-template-columns: 1fr;
+			grid-template-rows: auto;
+			gap: 10px;
+		}
+	}
+}
+
+//card desgin para cuando es una card principal
+
+.titleContainer{
+	padding: 10px 15px;
+	margin: 0;
+}
+
+.cardMainContainerTitle{
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: auto;
+}
+
+
+//Card simple para texto plano
+.simpleCardText{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	padding: 20px;
+
+	ol{
+		margin: 0 !important;
+	}
+}
+
+//Cards para el lista de elementos U5
+.step-list {
+    padding-left: 0;
+    list-style-type: none;
+	padding: 5px 20px;
+}
+
+.step-card {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.step-number {
+    background-color: #6e6e6e;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center; 
+    margin-right: 15px;
+}
+
+// ul {
+//     margin-top: 10px;
+//     margin-left: 45px;
+//     margin-bottom: 20px;
+// }
+
+// li {
+//     margin-bottom: 10px;
+// }
+
+/* Eliminar las animaciones que ya no se usan */
+@keyframes shimmerHorizontal {
+    0% { background-position: 200% 50%; }
+    50% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+@keyframes shimmerHorizontalReverse {
+    0% { background-position: -200% 50%; }
+    50% { background-position: 0% 50%; }
+    100% { background-position: -200% 50%; }
+}
+
+@keyframes shimmerVertical {
+    0% { background-position: 50% 200%; }
+    50% { background-position: 50% 0%; }
+    100% { background-position: 50% 200%; }
+}

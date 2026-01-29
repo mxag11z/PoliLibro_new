@@ -1,0 +1,242 @@
+/*Colores de unidad 4*/
+.navUnit4 {
+    background-color: #A35950;
+}
+
+.nav-superiorUnit4 {
+    background-color: #272c31 !important;
+}
+
+.footerDesignUnit4 {
+    border-bottom: #F7BBB3 30px solid !important;
+}
+
+.leftBorderUnit4 {
+    border-left: #C67B71 10px solid !important;
+    transition: all .2s ease;
+    font-weight: 600;
+}
+
+.leftBorderSecondaryUnit4 {
+    border-left: #A35950 10px solid !important;
+    transition: all .2s ease;
+}
+
+.leftBorderUnit4:hover,
+.leftBorderSecondaryUnit4:hover {
+    background-color: #272c31;
+    border-left: #924D45 20px solid !important;
+}
+
+.activeLinkOptionsContentUnit4 {
+    background-color: #A35950;
+    border-left: #924D45 20px solid !important;
+    font-weight: 600;
+    color: #fff !important;
+}
+
+.activeLinkOptionsContentUnit4 > p, .activeLinkOptionsContentUnit4 > i{
+    color: #fff !important;
+}
+
+.leftBorderOnUnit4 {
+    border-left: #FACECA 10px solid !important;
+    background-color: rgb(209, 209, 209);
+    font-weight: 700;
+    transition: all .1s ease;
+}
+
+/*Algunos estilos para la pantalla de carga de los cuestionarios*/
+:root {
+	--hue: 223;
+	--bg: hsl(var(--hue),10%,90%);
+	--fg: hsl(var(--hue),10%,10%);
+	--primary: #F0A399;
+	--primary-l: #F7BBB3;
+	--primary-d: #FACECA;
+	--white: hsl(var(--hue),10%,100%);
+	--white-d: hsl(var(--hue),10%,45%);
+}
+
+
+/*Menu lateral de textos*/
+.leftBorderUnit4Menu{
+    border-bottom: #F0A399 70px solid !important;
+    overflow-x: hidden;
+}
+
+.activeButtonTextLateral{
+    border-left: 10px #FACECA solid;
+    background-color: #272c31;
+    border-radius: 5px;
+    transition: all .1s ease-in-out;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14),
+        0 3px 1px -2px rgba(0, 0, 0, 0.2),
+        0 1px 5px 0 rgba(0, 0, 0, 0.12);
+}
+
+.lateralMenuAdjustTextTitle{
+    background-color: #F0A399;
+    position: relative;
+    top: -10px;
+    left: -10px;
+    width: 350px;
+    height: 60px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 10px;
+}
+
+/*Menu lateral para las secciones de la unidad en modo mobile*/
+.containerSectionLateralMobileMenu{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+.containerSectionLateralMobileMenu p{
+    padding: 10px 10px;
+    margin: 0 !important;
+    height: 40px !important;
+    font-weight: 600;
+    display: none;
+}
+
+.titleSectionMobileMenu{
+    height: 50px;
+    border-radius: 5px !important;
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+    grid-template-rows: auto;
+    cursor: pointer;
+}
+
+.titleSectionMobileMenu b{
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.titleSectionMobileMenu i{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titleSectionMobileMenu{
+    border-radius: 5px !important;
+}
+
+.activeLinkOptionsContentUnit4Mobile{
+    background-color: #1c1f22;
+    border-left: #FACECA 10px solid !important;
+    color: #cecece;
+    font-weight: 600;
+}
+
+#barraPreguntas,
+#barraPreguntas2 {
+    background: rgb(250, 206, 202);
+    background: -moz-linear-gradient(90deg, rgba(250, 206, 202, 1) 17%, rgba(240, 163, 153, 1) 100%);
+    background: -webkit-linear-gradient(90deg, rgba(250, 206, 202, 1) 17%, rgba(240, 163, 153, 1) 100%);
+    background: linear-gradient(90deg, rgba(250, 206, 202, 1) 17%, rgba(240, 163, 153, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#FACECA",endColorstr="#F0A399",GradientType=1); 
+    height: 20px;
+    border-radius: 5px;
+    width: 0px;
+    transition: all 0.1s ease-in-out;
+}
+
+/*Inputs modificacion del color*/
+/* Inactive/Active Default input field color */
+.input-field input[type]:not([readonly]),
+.input-field input[type]:focus:not([readonly]),
+.input-field textarea:not([readonly]),
+.input-field textarea:focus:not([readonly]) {
+    border-bottom: 1px solid #F7BBB3;
+    box-shadow: 0 1px 0 0 #F7BBB3;
+}
+
+/* Inactive/Active Default input label color */
+.input-field input[type]:focus:not([readonly]) + label,
+.input-field textarea:focus:not([readonly]) + label {
+    color: #F7BBB3;
+}
+
+/* Active/Inactive Invalid input field colors */
+.input-field input[type].invalid,
+.input-field input[type].invalid:focus,
+.input-field textarea.invalid,
+.input-field textarea.invalid:focus {
+    border-bottom: 1px solid #F7BBB3;
+    box-shadow: 0 1px 0 0 #F7BBB3;
+}
+
+/* Active/Inactive Invalid input label color */
+.input-field input[type].invalid:focus + label,
+.input-field input[type].invalid ~ .helper-text::after,
+.input-field input[type].invalid:focus ~ .helper-text::after,
+.input-field textarea.invalid:focus + label,
+.input-field textarea.invalid ~ .helper-text::after,
+.input-field textarea.invalid:focus ~ .helper-text::after {
+    color: #F7BBB3;
+}
+
+/* Active/Inactive Valid input field color */
+.input-field input[type].valid,
+.input-field input[type].valid:focus,
+.input-field textarea.valid,
+.input-field textarea.valid:focus {
+    border-bottom: 1px solid #F7BBB3;
+    box-shadow: 0 1px 0 0 #F7BBB3;
+}
+
+/* Active/Inactive Valid input label color */
+.input-field input[type].valid:focus + label,
+.input-field input[type].valid ~ .helper-text::after,
+.input-field input[type].valid:focus ~ .helper-text::after,
+.input-field textarea.valid:focus + label,
+.input-field textarea.valid ~ .helper-text::after,
+.input-field textarea.valid:focus ~ .helper-text::after {
+    color: #F7BBB3;
+}
+
+/* Estilos el nav (barra inferior) y para el menu de contenidos cuando se le hace click */
+li.indicator {
+    height: 4px !important;
+    background-color: #D77A70 !important;
+}
+
+.collapsible-header-clicked{
+    background-color: #D77A70 !important;
+    color: #dfdfdf !important;
+    font-weight: 600;
+}
+
+/*Estilos para el color del titulo de las cards de contenido*/
+.colorCardTitleContent{
+    background-color: #A35950 !important;
+}
+
+/*Estilos del boton de ayuda*/
+.colorButtonHelpUnit {
+    background-color: #A35950 !important;
+    
+    &:hover{
+        background-color: #924D45 !important;
+    }
+}
+
+/*Para el elemento de blockquote*/
+blockquote {
+    margin: 0 0 20px 0 !important;
+    border-left: 5px solid #F0A399;
+    font-weight: 500 !important;
+    border-radius: 0 10px 10px 0;
+    padding: 20px;
+}

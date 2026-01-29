@@ -1,0 +1,240 @@
+.browserContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #FAFBFE;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.browserContainer-inputContainer {
+  width: 100%;
+  height: 150px;
+  padding: 0 100px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  transition: all .4s ease;
+  background-color: #F8FAFC;
+  position: relative;
+  z-index: 1000;
+}
+
+.browserContainer-inputContainer-fixed {
+  position: fixed;
+  width: 100%;
+  height: 64px;
+  padding: 0 !important;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: #F8FAFC;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.browserContainer-inputContainer-input {
+  padding: 10px 20px;
+  width: 100%;
+  height: 50px;
+  border-radius: 0 10px 10px 0;
+  border: unset;
+  font-size: 1.3rem;
+  font-weight: 500;
+  transition: all .4s ease;
+}
+
+.browserContainer-inputContainer-input-fixed {
+  padding: 10px 20px;
+  height: 64px;
+  border-radius: 0;
+  border: unset;
+  font-size: 1.3rem;
+  font-weight: 500;
+  transition: all .4s ease;
+}
+
+.buttonBrowserOwn {
+  height: 50px;
+  width: 100px;
+  font-size: 2rem;
+  border-radius: 10px 0 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all .4s ease;
+}
+
+.buttonBrowserOwn-fixed {
+  height: 64px;
+  width: 100px;
+  font-size: 2rem;
+  border-radius: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all .4s ease;
+  z-index: 10000000;
+}
+
+@media (max-width: 800px) {
+  .browserContainer {
+    padding: 20px;
+  }
+
+  .browserContainer-inputContainer {
+    width: 100%;
+    height: 64px;
+    padding: 20px 10px 20px 10px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+  }
+}
+
+*:focus {
+  outline: none;
+}
+
+/*Caja de los conceptos*/
+
+.browserContainer-conceptsContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  padding: 0 100px 50px 100px;
+  gap: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.conceptCard {
+  padding: 20px;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(181, 199, 229, 0.1);
+  }
+}
+
+@media (max-width: 800px) {
+  .browserContainer-conceptsContainer {
+    padding: 20px 10px 20px 10px;
+    gap: 15px;
+  }
+
+  .conceptCard {
+    padding: 20px;
+  }
+}
+
+/* Estilos para el contenedor de filtros */
+#filterContainer {
+  margin: 0 auto 20px auto;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 800px;
+  background-color: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+  position: relative;
+  z-index: 1000;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Estilos para los botones de filtro */
+.unidadFilter {
+  position: relative;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background-color: #F5F7FA;
+  color: #4A5568;
+  border: none;
+  user-select: none;
+  min-width: 100px;
+  text-align: center;
+  
+  &:hover {
+    background-color: #EDF2F7;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  &.active {
+    background-color: #7C98D3;
+    color: white;
+    box-shadow: 0 2px 5px rgba(124, 152, 211, 0.3);
+    
+    &:hover {
+      background-color: #6785C4;
+      box-shadow: 0 4px 8px rgba(124, 152, 211, 0.4);
+    }
+  }
+
+  /* Efecto Ripple de Material Design */
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s ease-out, height 0.3s ease-out;
+  }
+
+  &:active::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+}
+
+/* Responsive para móviles */
+@media (max-width: 800px) {
+  #filterContainer {
+    margin: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    gap: 8px;
+  }
+  
+  .unidadFilter {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    min-width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  #filterContainer {
+    padding: 8px;
+    gap: 6px;
+  }
+  
+  .unidadFilter {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    min-width: 70px;
+  }
+}

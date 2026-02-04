@@ -447,8 +447,8 @@ contenido: `
     <div class="cardDesign clw border1Inf">
 
         <div class="shadow2 border1 clgreyl1">
-            <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">Por Definir (segunda fase de la
-                metodología Design Thinking)?</div>
+            <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">Definir (segunda fase de la
+                metodología Design Thinking)</div>
             <div class="cardDesign clgreyl1 border1Inf">
                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                     En esta segunda fase, tendrás que depurar la información que obtuviste en la fase anterior

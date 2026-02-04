@@ -505,6 +505,20 @@ const contenidosUnidad = {
                 <p class="clbktx textoDinamicoIdentificador textoReadingH2">
                     La mayoría de estos productos entregables de las etapas los deberás relacionar con el producto entregable de la fase principal, y las fases normalmente toman el nombre de estos productos entregables de las etapas: planeación, requisitos, diseño, construcción, prueba, entre otros, según corresponda. (Guía PMBOK, 2017).
                 </p>
+                <p class="clbktx textoDinamicoIdentificador textoReadingH2">
+                Cabe destacar que el ciclo de vida del software es un subconjunto del ciclo de vida del proyecto informático, y se centra en el desarrollo del software en sí. Existen varias metodologías de desarrollo tales como: cascada, ágil, iterativo e incremental, que te permitirán organizar, coordinar y establecen la forma de trabajo para el desarrollo de cada fase. <br>
+                Fases del ciclo de vida del software:
+                <br>
+                Según Pressman (2014) y Sommerville (2011), las fases principales son:
+                </p>
+                <ol class="browser-default clbktx textoDinamicoIdentificador textoReadingH2">
+                    <li><b>Análisis de requisitos:</b> identificación de las necesidades del usuario y especificación del software.</li>
+                    <li><b>Diseño:</b> estructuración de la arquitectura y componentes del software.</li>
+                    <li><b>Implementación:</b> desarrollo y codificación del software.</li>
+                    <li><b>Pruebas:</b> evaluación del software para detectar y corregir errores.</li>
+                    <li><b>Despliegue:</b> instalación y puesta en marcha del software en un entorno productivo.</li>
+                    <li><b>Mantenimiento:</b> actualización, corrección de errores y mejoras del software a lo largo del tiempo.</li>
+                </ol>
             </div>
         </div>
     </div>

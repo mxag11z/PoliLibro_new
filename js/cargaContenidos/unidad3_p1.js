@@ -1,10 +1,10 @@
 // Archivo unidad3_p1.js - Contiene las primeras secciones de la unidad 3
 const contenidosUnidad = {
-	inicio: {
-		id: "inicio",
-		titulo: "Inicio",
-		type: "contenido",
-		contenido: `
+    inicio: {
+        id: "inicio",
+        titulo: "Inicio",
+        type: "contenido",
+        contenido: `
 		<!--Menu para los contenidos en tiempo real-->
 		<div class="mainTabsContent" id="tabsContentID">
 			<ul id="tabs-swipe-demo" class="tabs clgreyl2 shadow4">
@@ -100,12 +100,12 @@ const contenidosUnidad = {
 		</div>
 	</div>
 </div>`,
-	},
-	unidadCompetencia: {
-		id: "unidadCompetencia",
-		titulo: "Unidad de competencia",
-		icono: "extension",
-		contenido: `
+    },
+    unidadCompetencia: {
+        id: "unidadCompetencia",
+        titulo: "Unidad de competencia",
+        icono: "extension",
+        contenido: `
 <div class="shadow4 border1 clw">
     <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">Unidad de competencia</div>
     <div class="cardDesign clw border1Inf">
@@ -120,12 +120,12 @@ const contenidosUnidad = {
             href="https://icons8.com/illustrations/">Ouch!</a></span>
     </div>
 </div>`,
-	},
-	evaluacionAprendizajes: {
-		id: "evaluacionAprendizajes",
-		titulo: "Evaluación de los aprendizajes",
-		icono: "assessment",
-		contenido: `
+    },
+    evaluacionAprendizajes: {
+        id: "evaluacionAprendizajes",
+        titulo: "Evaluación de los aprendizajes",
+        icono: "assessment",
+        contenido: `
 <br>
 <div id="test-swipe-4" class="tabsContentContainerInfo">
 
@@ -176,12 +176,12 @@ const contenidosUnidad = {
 
 </div>
 `,
-	},
-	introduccion: {
-		id: "introduccion",
-		titulo: "Introducción",
-		icono: "local_library",
-		contenido: `
+    },
+    introduccion: {
+        id: "introduccion",
+        titulo: "Introducción",
+        icono: "local_library",
+        contenido: `
 <div class="shadow4 border1 clw">
     <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">Introducción</div>
     <div class="cardDesign clw border1Inf">
@@ -206,32 +206,28 @@ const contenidosUnidad = {
         </span>
     </div>
 </div>`,
-	},
-	planGestion: {
-		id: "planGestion",
-		titulo: "3.1 Plan de gestión para la dirección del proyecto",
-		icono: "local_library",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    planGestion: {
+        id: "planGestion",
+        titulo: "3.1 Plan de gestión para la dirección del proyecto",
+        icono: "local_library",
+        contenido: `<div class="shadow4 border1 clw">
     <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">3.1 Plan de gestión para la
         dirección del proyecto</div>
     <div class="cardDesign clw border1Inf">
         <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-            El Plan de gestión para la dirección del proyecto se constituye por la documentación necesaria que se
-            concentra en un documento único.
-            Este documento debe estar formalmente documentado y aprobado, especificando cómo se va a dirigir la
-            ejecución, el monitoreo, el
-            control y el cierre del proyecto. Por lo general es elaborado por el gerente del proyecto en conjunto con su
-            equipo de trabajo.
+           El plan de gestión para la dirección del proyecto es un documento que, por lo general, es elaborado por el gerente del proyecto en coordinación con su equipo de trabajo. 
+En dicho plan se especifica cómo se va a dirigir la ejecución, el monitoreo, el control y el cierre del proyecto, por lo que debe estar debidamente documentado y aprobado.
         </p>
 
     </div>
 </div>`,
-	},
-	gestionIntegracion: {
-		id: "gestionIntegracion",
-		titulo: "3.1.1 Gestión de integración del proyecto",
-		icono: "local_library",
-		contenido: `<div class="shadow4 border1 clw">
+    },
+    gestionIntegracion: {
+        id: "gestionIntegracion",
+        titulo: "3.1.1 Gestión de integración del proyecto",
+        icono: "local_library",
+        contenido: `<div class="shadow4 border1 clw">
 
     <div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">3.1.1 Gestión de integración del
         proyecto</div>
@@ -239,9 +235,9 @@ const contenidosUnidad = {
         <p class="clbktx textoDinamicoIdentificador textoReadingH2">
 
             La institución mundial más importante dedicada a la Dirección de Proyectos es el Project Management
-            Institute, (PMI), dicha institución
+            Institute (PMI), dicha institución
             se encarga de publicar y actualizar el Project Management Body of Knowledge, más conocida como la guía
-            PMBOK, esta guía se considera el
+            PMBOK. Esta guía se considera el
             estándar más influyente que se aplica a la dirección de proyectos, considerando lo anterior el desarrollo de
             los temas de esta unidad
             temática se basa en la Guía PMBOK. <br><br>
@@ -327,12 +323,9 @@ const contenidosUnidad = {
             de diferentes especialidades. La guía PMBOK jerarquiza estas habilidades en una categoría a la que denomina
             Áreas de Conocimiento, la cual
             esta integrada por diez áreas. <br><br>
-            Esto no quiere decir que tu debes ser un experto en cada una de las diez áreas, sino que cuentes con
-            conocimiento suficientes de cada una
+            Esto no quiere decir que debes ser un experto en cada una de las diez áreas; sin embargo, es importante que cuentes con los conocimientos suficientes en cada una de dichas áreas
             de ellas.<br><br>
-            Las diez áreas de conocimiento se deben ver como un todo relacionado. Hay áreas como lo es el área de
-            integración, comunicación o riesgos
-            que son áreas transversales, y van a estar estrechamente relacionadas con el resto de las áreas.<br><br>
+            Las diez áreas de conocimiento se deben ver como un todo relacionado. Es importante mencionar que las áreas de integración, comunicación y riesgos son transversales; es decir, están relacionadas estrechamente con el resto de las áreas.<br><br>
             Actividades que se realizan en cada una de las diez áreas del conocimiento <br><br>
         </p>
         <div class="cardDesign clgreyl2 border1">
@@ -341,7 +334,7 @@ const contenidosUnidad = {
                     <tr>
 
                         <th class="clbktx textoStandarTable"></th>
-                        <th class="clbktx textoStandarTable">Área</th>
+                        <th class="clbktx textoStandarTable" style="text-align:left">Área</th>
                         <th class="clbktx textoStandarTable">Actividades a realizar</th>
                     </tr>
                 </thead>
@@ -349,7 +342,7 @@ const contenidosUnidad = {
                 <tbody>
                     <tr>
                         <td class="cellCenter textoStandarTable">1</td>
-                        <td class="textoStandarTable">Gestión de la integración</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de la integración</td>
                         <td class="textoStandarTable">
                             Identificar, definir, combinar, unificar y coordinar los diversos procesos y actividades de
                             dirección del proyecto.
@@ -357,7 +350,7 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">2</td>
-                        <td class="textoStandarTable">Gestión del alcance</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión del alcance</td>
                         <td class="textoStandarTable">
                             Garantizar que el proyecto incluye todo el trabajo requerido (y únicamente el trabajo
                             requerido) para completarlo con éxito.
@@ -365,14 +358,14 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">3</td>
-                        <td class="textoStandarTable">Gestión del tiempo</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión del tiempo</td>
                         <td class="textoStandarTable">
                             Gestionar que el proyecto termine dentro del plazo previsto.
                         </td>
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">4</td>
-                        <td class="textoStandarTable">Gestión de los costos</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de los costos</td>
                         <td class="textoStandarTable">
                             Planificar, estimar, presupuestar, financiar, obtener financiación, y controlar los costos
                             de modo que se complete el proyecto
@@ -381,16 +374,14 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">5</td>
-                        <td class="textoStandarTable">Gestión de la calidad</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de la calidad</td>
                         <td class="textoStandarTable">
-                            Planificar, estimar, presupuestar, financiar, obtener financiación y controlar los costes de
-                            modo que se complete el proyecto
-                            dentro del presupuesto aprobado
+                        Establecer, aplicar y verificar los procesos, estándares, documentación (incluyendo requerimientos), el diseño y el código del sistema para así garantizar que los resultados del proyecto estén acordes con lo planeado.
                         </td>
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">6</td>
-                        <td class="textoStandarTable">Gestión de los recursos</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de los recursos</td>
                         <td class="textoStandarTable">
                             Garantizar la disponibilidad de los recursos necesarios para el director y el equipo de
                             proyecto, en el momento y
@@ -399,7 +390,7 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">7</td>
-                        <td class="textoStandarTable">Gestión de la comunicación</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de la comunicación</td>
                         <td class="textoStandarTable">
                             Garantizar la adecuada recopilación, creación, distribución, almacenamiento, recuperación,
                             gestión, control, y disposición
@@ -408,7 +399,7 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">8</td>
-                        <td class="textoStandarTable">Gestión del riesgo</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión del riesgo</td>
                         <td class="textoStandarTable">
                             Identificar, analizar, planificar las respuestas y controlar las incertidumbres del
                             proyecto.
@@ -416,7 +407,7 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">9</td>
-                        <td class="textoStandarTable">Gestión de las adquisiciones</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de las adquisiciones</td>
                         <td class="textoStandarTable">
                             Comprar o adquirir los productos o servicios requeridos por terceros, ajenos a la
                             organización.
@@ -424,7 +415,7 @@ const contenidosUnidad = {
                     </tr>
                     <tr>
                         <td class="cellCenter textoStandarTable">10</td>
-                        <td class="textoStandarTable">Gestión de los interesados</td>
+                        <td class="textoStandarTable" style="text-align:left">Gestión de los interesados</td>
                         <td class="textoStandarTable">
                             Identificar a todas las personas u organizaciones impactadas por el proyecto, analizar sus
                             expectativas e impacto, y crear estrategias para lograr
@@ -445,7 +436,7 @@ const contenidosUnidad = {
 </div>
 </div>
 </div>`,
-	},
+    },
 };
 
 // Exportar el objeto de contenidos para que pueda ser importado por unidad3.js

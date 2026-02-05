@@ -149,18 +149,23 @@ const contenidosUnidad = {
         </div>
     </div><br>
 
-    <!-- SECCIÓN 3: Actividades para la programación -->
-    <div class="shadow2 border1 clgreyl1" style="margin-bottom: 30px; margin-top: 30px;">
-        <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">3.2.2 Actividades para la programación (implementación)</div>
-        <div class="cardDesign clgreyl1 border1Inf">
-            <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                La programación también conocida como implementación consiste en convertir el diseño en código fuente ejecutable, desarrollando los componentes definidos en la arquitectura del software.
-            </p>
-            <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-                <b>Actividades principales para la programación:</b>
-            </p>
-        </div>
-    </div>
+</div>
+</div>`,
+	},
+	actividadesProgramacion: {
+		id: "actividadesProgramacion",
+		titulo: "3.2.2 Actividades para la programación (implementación)",
+		icono: "local_library",
+		contenido: `<div class="shadow4 border1 clw">
+<div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">3.2.2 Actividades para la programación (implementación)</div>
+<div class="cardDesign clw border1Inf">
+    <p class="clbktx textoDinamicoIdentificador textoReadingH2">
+        La programación también conocida como implementación consiste en convertir el diseño en código fuente ejecutable, desarrollando los componentes definidos en la arquitectura del software.
+    </p><br>
+
+    <p class="clbktx textoDinamicoIdentificador textoReadingH2">
+        <b>Actividades principales para la programación:</b>
+    </p>
 
     <div class="shadow2 border1 clgreyl1">
         <div class="textoTitulo titleContainer clbktx clgreyl2 border1Sup">a. Preparación del entorno de desarrollo</div>
@@ -216,19 +221,6 @@ const contenidosUnidad = {
         </div>
     </div><br>
 
-</div>
-</div>`,
-	},
-	actividadesProgramacion: {
-		id: "actividadesProgramacion",
-		titulo: "3.2.2 Actividades para la programación",
-		icono: "local_library",
-		contenido: `<div class="shadow4 border1 clw">
-<div class="textoTitulo titleContainer white-text colorCardTitleContent border1Sup">3.2.2 Actividades para la programación (implementación)</div>
-<div class="cardDesign clw border1Inf">
-    <p class="clbktx textoDinamicoIdentificador textoReadingH2">
-        La programación también conocida como implementación consiste en convertir el diseño en código fuente ejecutable, desarrollando los componentes definidos en la arquitectura del software.
-    </p>
 </div>
 </div>`,
 	},
